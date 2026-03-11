@@ -1,0 +1,22 @@
+[
+  {
+    "id": "1771472338001",
+    "name": "Nandini Gupta",
+    "profileImage": "https://www.svgrepo.com/show/446531/avatar.svg",
+    "gender": "Female",
+    "department": "Engineer",
+    "basicSalary": "40000",
+    "joiningDate": "2026-02-11",
+    "notes": ""
+  },
+  {
+    "id": "1771556487060",
+    "name": "Mahak Gupta",
+    "profileImage": "https://www.svgrepo.com/show/446531/avatar.svg",
+    "gender": "Female",
+    "department": "HR",
+    "basicSalary": "40000",
+    "joiningDate": "2026-02-24",
+    "notes": ""
+  }
+]
